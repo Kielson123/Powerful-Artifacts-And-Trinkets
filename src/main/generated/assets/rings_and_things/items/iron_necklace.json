@@ -14,82 +14,82 @@
       {
         "model": {
           "type": "minecraft:model",
-          "model": "rings_and_things:item/iron_necklace_diamond"
+          "model": "rings_and_things:item/iron_necklace_ruby"
         },
         "when": {
-          "gem": "diamond"
+          "gem": "ruby"
         }
       },
       {
         "model": {
           "type": "minecraft:model",
-          "model": "rings_and_things:item/iron_necklace_emerald"
+          "model": "rings_and_things:item/iron_necklace_peridot"
         },
         "when": {
-          "gem": "emerald"
+          "gem": "peridot"
         }
       },
       {
         "model": {
           "type": "minecraft:model",
-          "model": "rings_and_things:item/iron_necklace_amethyst"
+          "model": "rings_and_things:item/iron_necklace_tanzanite"
         },
         "when": {
-          "gem": "amethyst"
+          "gem": "tanzanite"
         }
       },
       {
         "model": {
           "type": "minecraft:model",
-          "model": "rings_and_things:item/iron_necklace_resin"
+          "model": "rings_and_things:item/iron_necklace_sunstone"
         },
         "when": {
-          "gem": "resin"
+          "gem": "sunstone"
         }
       },
       {
         "model": {
           "type": "minecraft:model",
-          "model": "rings_and_things:item/iron_necklace_prismarine"
+          "model": "rings_and_things:item/iron_necklace_aquamarine"
         },
         "when": {
-          "gem": "prismarine"
+          "gem": "aquamarine"
         }
       },
       {
         "model": {
           "type": "minecraft:model",
-          "model": "rings_and_things:item/iron_necklace_obsidian"
+          "model": "rings_and_things:item/iron_necklace_malachite"
         },
         "when": {
-          "gem": "obsidian"
+          "gem": "malachite"
         }
       },
       {
         "model": {
           "type": "minecraft:model",
-          "model": "rings_and_things:item/iron_necklace_quartz"
+          "model": "rings_and_things:item/iron_necklace_sapphire"
         },
         "when": {
-          "gem": "quartz"
+          "gem": "sapphire"
         }
       },
       {
         "model": {
           "type": "minecraft:model",
-          "model": "rings_and_things:item/iron_necklace_glowstone"
+          "model": "rings_and_things:item/iron_necklace_topaz"
         },
         "when": {
-          "gem": "glowstone"
+          "gem": "topaz"
         }
       },
       {
         "model": {
           "type": "minecraft:model",
-          "model": "rings_and_things:item/iron_necklace_redstone"
+          "model": "rings_and_things:item/iron_necklace_opal"
         },
         "when": {
-          "gem": "redstone"
+          "gem": "opal"
         }
       }
     ],

@@ -4,6 +4,7 @@ import com.kielson.jewelry_slots.PlayerJewelrySlots;
 import com.kielson.jewelry_slots.JewelryAttributeHandler;
 import com.kielson.jewelry_slots.JewelryContainer;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.storage.ValueInput;
@@ -74,15 +75,23 @@ public class PlayerMixin implements PlayerJewelrySlots {
         ItemStack necklaceItem = this.jewelrySlots.getItem(PlayerJewelrySlots.NECKLACE_SLOT);
 
         if (!ringItem.isEmpty()) {
-            player.drop(ringItem, true, false);
+            dropJewelryStack(player, ringItem);
         }
         if(!braceletItem.isEmpty()){
-            player.drop(braceletItem, true, false);
+            dropJewelryStack(player, braceletItem);
         }
         if(!necklaceItem.isEmpty()){
-            player.drop(necklaceItem, true, false);
+            dropJewelryStack(player, necklaceItem);
         }
         this.jewelrySlots.clearContent();
+    }
+
+    @Unique
+    private static void dropJewelryStack(Player player, ItemStack stack) {
+        ItemEntity dropped = player.createItemStackToDrop(stack, true, false);
+        if (dropped != null) {
+            player.level().addFreshEntity(dropped);
+        }
     }
 
     @Inject(method = "die", at = @At("TAIL"))

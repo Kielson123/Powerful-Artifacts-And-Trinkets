@@ -28,10 +28,10 @@
 		"rings_and_things.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.2",
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
 		"java": ">=25",
-		"fabric-api": ">=0.152.2+26.2"
+		"fabric-api": ">=0.167.0+26.3"
 	},
 	"accessWidener" : "rings_and_things.accesswidener"
 }

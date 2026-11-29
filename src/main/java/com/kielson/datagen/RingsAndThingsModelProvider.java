@@ -46,6 +46,16 @@ public class RingsAndThingsModelProvider extends FabricModelProvider {
         generateJewelryItem(RingsAndThingsItems.IRON_NECKLACE, itemModelGenerators);
         generateJewelryItem(RingsAndThingsItems.GOLDEN_NECKLACE, itemModelGenerators);
         generateJewelryItem(RingsAndThingsItems.NETHERITE_NECKLACE, itemModelGenerators);
+
+        itemModelGenerators.generateFlatItem(RingsAndThingsItems.RUBY, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(RingsAndThingsItems.PERIDOT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(RingsAndThingsItems.TANZANITE, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(RingsAndThingsItems.SUNSTONE, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(RingsAndThingsItems.AQUAMARINE, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(RingsAndThingsItems.MALACHITE, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(RingsAndThingsItems.SAPPHIRE, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(RingsAndThingsItems.TOPAZ, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(RingsAndThingsItems.OPAL, ModelTemplates.FLAT_ITEM);
     }
 
     private void generateJewelryItem(Item item, ItemModelGenerators itemModelGenerators){
@@ -55,42 +65,42 @@ public class RingsAndThingsModelProvider extends FabricModelProvider {
                         item,
                         "_empty",
                         ModelTemplates.FLAT_ITEM))),
-                ItemModelUtils.when(new JewelryComponent("diamond"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
-                        TextureMapping.getItemTexture(item, "_diamond").sprite(),
+                ItemModelUtils.when(new JewelryComponent("ruby"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
+                        TextureMapping.getItemTexture(item, "_ruby").sprite(),
                         TextureMapping.getItemTexture(item),
-                        TextureMapping.getItemTexture(item, "_diamond")))),
-                ItemModelUtils.when(new JewelryComponent("emerald"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
-                        TextureMapping.getItemTexture(item, "_emerald").sprite(),
+                        TextureMapping.getItemTexture(item, "_ruby")))),
+                ItemModelUtils.when(new JewelryComponent("peridot"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
+                        TextureMapping.getItemTexture(item, "_peridot").sprite(),
                         TextureMapping.getItemTexture(item),
-                        TextureMapping.getItemTexture(item, "_emerald")))),
-                ItemModelUtils.when(new JewelryComponent("amethyst"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
-                        TextureMapping.getItemTexture(item, "_amethyst").sprite(),
+                        TextureMapping.getItemTexture(item, "_peridot")))),
+                ItemModelUtils.when(new JewelryComponent("tanzanite"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
+                        TextureMapping.getItemTexture(item, "_tanzanite").sprite(),
                         TextureMapping.getItemTexture(item),
-                        TextureMapping.getItemTexture(item, "_amethyst")))),
-                ItemModelUtils.when(new JewelryComponent("resin"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
-                        TextureMapping.getItemTexture(item, "_resin").sprite(),
+                        TextureMapping.getItemTexture(item, "_tanzanite")))),
+                ItemModelUtils.when(new JewelryComponent("sunstone"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
+                        TextureMapping.getItemTexture(item, "_sunstone").sprite(),
                         TextureMapping.getItemTexture(item),
-                        TextureMapping.getItemTexture(item, "_resin")))),
-                ItemModelUtils.when(new JewelryComponent("prismarine"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
-                        TextureMapping.getItemTexture(item, "_prismarine").sprite(),
+                        TextureMapping.getItemTexture(item, "_sunstone")))),
+                ItemModelUtils.when(new JewelryComponent("aquamarine"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
+                        TextureMapping.getItemTexture(item, "_aquamarine").sprite(),
                         TextureMapping.getItemTexture(item),
-                        TextureMapping.getItemTexture(item, "_prismarine")))),
-                ItemModelUtils.when(new JewelryComponent("obsidian"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
-                        TextureMapping.getItemTexture(item, "_obsidian").sprite(),
+                        TextureMapping.getItemTexture(item, "_aquamarine")))),
+                ItemModelUtils.when(new JewelryComponent("malachite"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
+                        TextureMapping.getItemTexture(item, "_malachite").sprite(),
                         TextureMapping.getItemTexture(item),
-                        TextureMapping.getItemTexture(item, "_obsidian")))),
-                ItemModelUtils.when(new JewelryComponent("quartz"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
-                        TextureMapping.getItemTexture(item, "_quartz").sprite(),
+                        TextureMapping.getItemTexture(item, "_malachite")))),
+                ItemModelUtils.when(new JewelryComponent("sapphire"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
+                        TextureMapping.getItemTexture(item, "_sapphire").sprite(),
                         TextureMapping.getItemTexture(item),
-                        TextureMapping.getItemTexture(item, "_quartz")))),
-                ItemModelUtils.when(new JewelryComponent("glowstone"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
-                        TextureMapping.getItemTexture(item, "_glowstone").sprite(),
+                        TextureMapping.getItemTexture(item, "_sapphire")))),
+                ItemModelUtils.when(new JewelryComponent("topaz"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
+                        TextureMapping.getItemTexture(item, "_topaz").sprite(),
                         TextureMapping.getItemTexture(item),
-                        TextureMapping.getItemTexture(item, "_glowstone")))),
-                ItemModelUtils.when(new JewelryComponent("redstone"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
-                        TextureMapping.getItemTexture(item, "_redstone").sprite(),
+                        TextureMapping.getItemTexture(item, "_topaz")))),
+                ItemModelUtils.when(new JewelryComponent("opal"), ItemModelUtils.plainModel(itemModelGenerators.generateLayeredItem(
+                        TextureMapping.getItemTexture(item, "_opal").sprite(),
                         TextureMapping.getItemTexture(item),
-                        TextureMapping.getItemTexture(item, "_redstone"))))
+                        TextureMapping.getItemTexture(item, "_opal"))))
             )
         );
     }

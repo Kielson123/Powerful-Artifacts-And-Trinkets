@@ -67,21 +67,21 @@ public record JewelryComponent(String gem) {
         NONE("none", new Pair[][]{
                 {},{},{}
         }, 0x000000),
-        DIAMOND("diamond", new Pair[][]{
+        RUBY("ruby", new Pair[][]{
                 {createPair(Attributes.MAX_HEALTH, 6, AttributeModifier.Operation.ADD_VALUE)},
                 {createPair(KielsonsAPIAttributes.PASSIVE_REGENERATION, 0.25, AttributeModifier.Operation.ADD_VALUE),
                         createPair(KielsonsAPIAttributes.HEALING_MULTIPLIER, 0.5, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)},
                 {createPair(KielsonsAPIAttributes.POISON_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE),
                         createPair(KielsonsAPIAttributes.WITHER_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE)}
-        }, 0xa4fdf0),
-        EMERALD("emerald", new Pair[][]{
+        }, 0xd91e36),
+        PERIDOT("peridot", new Pair[][]{
                 {createPair(Attributes.LUCK, 5, AttributeModifier.Operation.ADD_VALUE)},
                 {createPair(KielsonsAPIAttributes.TRADE_DISCOUNT_MULTIPLIER, -0.33, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL),
                         createPair(KielsonsAPIAttributes.EXPERIENCE_MULTIPLIER, 2, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)},
                 {createPair(KielsonsAPIAttributes.ILLAGER_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE),
                         createPair(KielsonsAPIAttributes.PIGLIN_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE)}
         }, 0x82f6ad),
-        AMETHYST("amethyst", new Pair[][]{
+        TANZANITE("tanzanite", new Pair[][]{
                 {createPair(Attributes.ATTACK_DAMAGE, 1.5, AttributeModifier.Operation.ADD_VALUE),
                         createPair(Attributes.ATTACK_SPEED, 0.75, AttributeModifier.Operation.ADD_VALUE)},
                 {createPair(KielsonsAPIAttributes.RANGED_DAMAGE, 2, AttributeModifier.Operation.ADD_VALUE),
@@ -89,45 +89,45 @@ public record JewelryComponent(String gem) {
                 {createPair(KielsonsAPIAttributes.BLINDNESS_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE),
                         createPair(KielsonsAPIAttributes.DARKNESS_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE)}
         }, 0xcfa0f3),
-        RESIN("resin", new Pair[][]{
+        SUNSTONE("sunstone", new Pair[][]{
                 {createPair(Attributes.BURNING_TIME, -0.5, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)},
                 {createPair(KielsonsAPIAttributes.FREEZING_RESISTANCE, 0.5, AttributeModifier.Operation.ADD_VALUE)},
                 {createPair(KielsonsAPIAttributes.VOID_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE)}
         }, 0xf3791b),
-        PRISMARINE("prismarine", new Pair[][]{
+        AQUAMARINE("aquamarine", new Pair[][]{
                 {createPair(KielsonsAPIAttributes.SWIMMING_SPEED, 1.25, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)},
                 {createPair(Attributes.OXYGEN_BONUS, 1, AttributeModifier.Operation.ADD_VALUE),
                         createPair(Attributes.SUBMERGED_MINING_SPEED, 0.5, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)},
                 {createPair(KielsonsAPIAttributes.WATER_MOB_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE)}
-        }, 0xa4d1c2),
-        OBSIDIAN("obsidian", new Pair[][]{
+        }, 0x73ebff),
+        MALACHITE("malachite", new Pair[][]{
                 {createPair(Attributes.ARMOR, 3, AttributeModifier.Operation.ADD_VALUE),
                         createPair(Attributes.ARMOR_TOUGHNESS, 3, AttributeModifier.Operation.ADD_VALUE)},
                 {createPair(Attributes.KNOCKBACK_RESISTANCE, 0.4, AttributeModifier.Operation.ADD_VALUE),
                         createPair(Attributes.EXPLOSION_KNOCKBACK_RESISTANCE, 0.67, AttributeModifier.Operation.ADD_VALUE)},
                 {createPair(KielsonsAPIAttributes.WEAKNESS_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE),
                         createPair(KielsonsAPIAttributes.MINING_FATIGUE_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE)}
-        }, 0xaa0f01),
-        QUARTZ("quartz", new Pair[][]{
+        }, 0x197a56),
+        SAPPHIRE("sapphire", new Pair[][]{
                 {createPair(Attributes.MOVEMENT_SPEED, 0.33, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)},
                 {createPair(Attributes.MOVEMENT_EFFICIENCY, 0.75, AttributeModifier.Operation.ADD_VALUE),
                         createPair(Attributes.SNEAKING_SPEED, 0.5, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)},
                 {createPair(KielsonsAPIAttributes.SLOWNESS_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE)}
-        }, 0xeae5de),
-        GLOWSTONE("glowstone", new Pair[][]{
+        }, 0x1e40af),
+        TOPAZ("topaz", new Pair[][]{
                 {createPair(Attributes.JUMP_STRENGTH, 0.5, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)},
                 {createPair(Attributes.FALL_DAMAGE_MULTIPLIER, -0.4, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL),
                         createPair(Attributes.SAFE_FALL_DISTANCE, 1.5, AttributeModifier.Operation.ADD_VALUE)},
                 {createPair(KielsonsAPIAttributes.LEVITATION_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE)}
         }, 0xffc95e),
-        REDSTONE("redstone", new Pair[][]{
+        OPAL("opal", new Pair[][]{
                 {createPair(Attributes.BLOCK_BREAK_SPEED, 0.1, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL),
                         createPair(Attributes.MINING_EFFICIENCY, 5, AttributeModifier.Operation.ADD_VALUE)},
                 {createPair(Attributes.ENTITY_INTERACTION_RANGE, 1.5, AttributeModifier.Operation.ADD_VALUE),
                         createPair(Attributes.BLOCK_INTERACTION_RANGE, 1.5, AttributeModifier.Operation.ADD_VALUE),
                         createPair(KielsonsAPIAttributes.ITEM_PICK_UP_RANGE, 1, AttributeModifier.Operation.ADD_VALUE)},
                 {createPair(KielsonsAPIAttributes.CREEPER_IMMUNITY, BooleanAttribute.TRUE, AttributeModifier.Operation.ADD_VALUE)}
-        }, 0xff0000);
+        }, 0x8d98a8);
 
         public final String name;
         public final Pair<Holder<Attribute>, AttributeModifier>[][] attributeModifiers;

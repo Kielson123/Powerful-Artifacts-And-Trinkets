@@ -3,6 +3,7 @@ package com.kielson;
 import com.kielson.item.RingsAndThingsItemGroups;
 import com.kielson.item.RingsAndThingsItems;
 import com.kielson.util.RingsAndThingsComponents;
+import com.kielson.util.RingsAndThingsLootTables;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -18,5 +19,6 @@ public class RingsAndThings implements ModInitializer {
 		RingsAndThingsComponents.initialize();
 		RingsAndThingsItemGroups.initialize();
 		RingsAndThingsTags.initialize();
+		RingsAndThingsLootTables.initialize();
 	}
 }

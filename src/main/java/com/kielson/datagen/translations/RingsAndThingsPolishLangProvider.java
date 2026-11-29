@@ -39,5 +39,15 @@ public class RingsAndThingsPolishLangProvider extends FabricLanguageProvider {
         translationBuilder.add(RingsAndThingsItems.IRON_NECKLACE, "Żelazny naszyjnik");
         translationBuilder.add(RingsAndThingsItems.GOLDEN_NECKLACE, "Złoty naszyjnik");
         translationBuilder.add(RingsAndThingsItems.NETHERITE_NECKLACE, "Netherytowy naszyjnik");
+
+        translationBuilder.add(RingsAndThingsItems.RUBY, "Rubin");
+        translationBuilder.add(RingsAndThingsItems.PERIDOT, "Perydot");
+        translationBuilder.add(RingsAndThingsItems.TANZANITE, "Tanzanit");
+        translationBuilder.add(RingsAndThingsItems.SUNSTONE, "Kamień słoneczny");
+        translationBuilder.add(RingsAndThingsItems.AQUAMARINE, "Akwamaryn");
+        translationBuilder.add(RingsAndThingsItems.MALACHITE, "Malachit");
+        translationBuilder.add(RingsAndThingsItems.SAPPHIRE, "Szafir");
+        translationBuilder.add(RingsAndThingsItems.TOPAZ, "Topaz");
+        translationBuilder.add(RingsAndThingsItems.OPAL, "Opal");
     }
 }

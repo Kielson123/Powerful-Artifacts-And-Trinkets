@@ -20,9 +20,13 @@ public class RingsAndThingsItemGroups {
     );
 
     public static final CreativeModeTab RINGS_AND_THINGS_TAB = FabricCreativeModeTab.builder()
-            .icon(() -> JewelryComponent.setGem(new ItemStack(RingsAndThingsItems.STONE_RING), JewelryComponent.Gem.EMERALD))
+            .icon(() -> JewelryComponent.setGem(new ItemStack(RingsAndThingsItems.STONE_RING), JewelryComponent.Gem.PERIDOT))
             .title(Component.translatable("itemGroup." + MOD_ID))
             .displayItems((_, output) -> {
+
+                for (Item gemItem : getGemItems()) {
+                    output.accept(gemItem);
+                }
 
                 for(ItemStack itemStack : getJewelryStacks()){
                     output.accept(itemStack);
@@ -39,6 +43,26 @@ public class RingsAndThingsItemGroups {
             }
 
         });
+    }
+
+    private static void addItemsToIngredients() {
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(content -> {
+            content.insertAfter(Items.EMERALD, getGemItems());
+        });
+    }
+
+    private static Item[] getGemItems() {
+        return new Item[]{
+                RingsAndThingsItems.RUBY,
+                RingsAndThingsItems.PERIDOT,
+                RingsAndThingsItems.TANZANITE,
+                RingsAndThingsItems.SUNSTONE,
+                RingsAndThingsItems.AQUAMARINE,
+                RingsAndThingsItems.MALACHITE,
+                RingsAndThingsItems.SAPPHIRE,
+                RingsAndThingsItems.TOPAZ,
+                RingsAndThingsItems.OPAL
+        };
     }
 
     private static ArrayList<ItemStack> getJewelryStacks(){
@@ -62,5 +86,6 @@ public class RingsAndThingsItemGroups {
     public static void initialize() {
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, RINGS_AND_THINGS_KEY, RINGS_AND_THINGS_TAB);
         addItemsToToolsAndUtilities();
+        addItemsToIngredients();
     }
 }

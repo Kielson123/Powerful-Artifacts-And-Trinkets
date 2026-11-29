@@ -42,5 +42,15 @@ public class RingsAndThingsItems {
     public static final Item NETHERITE_NECKLACE = ItemHelper.registerItem(MOD_ID, "netherite_necklace", properties ->
             new JewelryItem(JewelryComponent.Material.NETHERITE, properties.fireResistant()), new Item.Properties().fireResistant());
 
+    public static final Item RUBY = ItemHelper.registerItem(MOD_ID, "ruby", Item::new, new Item.Properties());
+    public static final Item PERIDOT = ItemHelper.registerItem(MOD_ID, "peridot", Item::new, new Item.Properties());
+    public static final Item TANZANITE = ItemHelper.registerItem(MOD_ID, "tanzanite", Item::new, new Item.Properties());
+    public static final Item SUNSTONE = ItemHelper.registerItem(MOD_ID, "sunstone", Item::new, new Item.Properties());
+    public static final Item AQUAMARINE = ItemHelper.registerItem(MOD_ID, "aquamarine", Item::new, new Item.Properties());
+    public static final Item MALACHITE = ItemHelper.registerItem(MOD_ID, "malachite", Item::new, new Item.Properties());
+    public static final Item SAPPHIRE = ItemHelper.registerItem(MOD_ID, "sapphire", Item::new, new Item.Properties());
+    public static final Item TOPAZ = ItemHelper.registerItem(MOD_ID, "topaz", Item::new, new Item.Properties());
+    public static final Item OPAL = ItemHelper.registerItem(MOD_ID, "opal", Item::new, new Item.Properties());
+
     public static void initialize(){}
 }
