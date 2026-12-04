@@ -9,7 +9,7 @@ import net.minecraft.world.item.ItemStack;
 import org.jetbrains.annotations.Nullable;
 import org.jspecify.annotations.NonNull;
 
-import static com.kielson.RingsAndThings.MOD_ID;
+import static com.kielson.PowArtAndTrin.MOD_ID;
 
 public class JewelrySlot extends Slot {
     private final String emptyIconPath;

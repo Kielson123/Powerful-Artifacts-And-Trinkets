@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "powerful_artifacts_and_trinkets:item/golden_ring_empty"
+  }
+}

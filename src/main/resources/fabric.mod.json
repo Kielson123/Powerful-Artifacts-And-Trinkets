@@ -1,31 +1,31 @@
 {
 	"schemaVersion": 1,
-	"id": "rings_and_things",
+	"id": "powerful_artifacts_and_trinkets",
 	"version": "0.1",
-	"name": "Rings & Things",
-	"description": "A minecraft mod that adds a ton of useful jewelry.",
+	"name": "Powerful Artifacts & Trinkets",
+	"description": "A minecraft mod that adds a handful of powerful artifacts and trinkets.",
 	"authors": [
 		"_Kielson"
 	],
 	"contact": {
-		"sources": "https://github.com/Kielson123/Rings-And-Things"
+		"sources": "https://github.com/Kielson123/Powerful-Artifacts-And-Trinkets"
 	},
 	"license": "MIT",
-	"icon": "assets/rings_and_things/icon.png",
+	"icon": "assets/powerful_artifacts_and_trinkets/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-          "com.kielson.RingsAndThings"
+          "com.kielson.PowArtAndTrin"
 		],
 		"fabric-datagen": [
-			"com.kielson.datagen.RingsAndThingsDataGenerator"
+			"com.kielson.datagen.PowArtAndTrinDataGenerator"
 		],
 		"client": [
-			"com.kielson.client.RingsAndThingsClient"
+			"com.kielson.client.PowArtAndTrinClient"
 		]
 	},
 	"mixins": [
-		"rings_and_things.mixins.json"
+		"powerful_artifacts_and_trinkets.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
@@ -33,5 +33,5 @@
 		"java": ">=25",
 		"fabric-api": ">=0.167.0+26.3"
 	},
-	"accessWidener" : "rings_and_things.accesswidener"
+	"accessWidener" : "powerful_artifacts_and_trinkets.accesswidener"
 }

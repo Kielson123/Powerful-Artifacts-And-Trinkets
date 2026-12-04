@@ -12,7 +12,7 @@ base {
 }
 
 loom {
-	accessWidenerPath = file("src/main/resources/rings_and_things.accesswidener")
+	accessWidenerPath = file("src/main/resources/powerful_artifacts_and_trinkets.accesswidener")
 }
 
 repositories {
@@ -83,7 +83,7 @@ modrinth {
 	token = project.modrinth_token
 	projectId = "lJF5sTXV"
 	versionNumber = "${project.mod_version}-${project.minecraft_version}"
-	versionName = "Rings & Things ${project.mod_version} - ${project.minecraft_version}"
+	versionName = "Powerful Artifacts & Trinkets ${project.mod_version} - ${project.minecraft_version}"
 	versionType = project.version_type
 	uploadFile = jar
 	gameVersions = [String.valueOf(project.minecraft_version)]

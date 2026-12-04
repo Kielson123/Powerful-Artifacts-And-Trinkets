@@ -1,7 +1,7 @@
 package com.kielson.util;
 
 import com.kielson.KielsonsAPIAttributes;
-import com.kielson.RingsAndThingsTags;
+import com.kielson.PowArtAndTrinTags;
 import com.kielson.jewelry_slots.PlayerJewelrySlots;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
@@ -16,7 +16,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
 import org.apache.commons.lang3.tuple.Pair;
 
-import static com.kielson.RingsAndThings.MOD_ID;
+import static com.kielson.PowArtAndTrin.MOD_ID;
 
 public record JewelryComponent(String gem) {
 
@@ -27,15 +27,15 @@ public record JewelryComponent(String gem) {
     public static ItemStack setGem(ItemStack itemStack, Gem gem){
         int i;
         EquipmentSlotGroup slotGroup;
-        if (itemStack.is(RingsAndThingsTags.RINGS)) {
+        if (itemStack.is(PowArtAndTrinTags.RINGS)) {
             i = 0;
             slotGroup = PlayerJewelrySlots.getCustomGroup("ring");
         }
-        else if (itemStack.is(RingsAndThingsTags.BRACELETS)) {
+        else if (itemStack.is(PowArtAndTrinTags.BRACELETS)) {
             i = 1;
             slotGroup = PlayerJewelrySlots.getCustomGroup("bracelet");
         }
-        else if (itemStack.is(RingsAndThingsTags.NECKLACES)) {
+        else if (itemStack.is(PowArtAndTrinTags.NECKLACES)) {
             i = 2;
             slotGroup = PlayerJewelrySlots.getCustomGroup("necklace");
         }
@@ -46,7 +46,7 @@ public record JewelryComponent(String gem) {
             builder.add(pair.getLeft(), pair.getRight(), slotGroup);
         }
         itemStack.set(DataComponents.ATTRIBUTE_MODIFIERS, builder.build());
-        itemStack.set(RingsAndThingsComponents.JEWELRY_COMPONENT, new JewelryComponent(gem.name));
+        itemStack.set(PowArtAndTrinComponents.JEWELRY_COMPONENT, new JewelryComponent(gem.name));
         return itemStack;
     }
 
@@ -144,7 +144,7 @@ public record JewelryComponent(String gem) {
                     new AttributeModifier(
                             Identifier.fromNamespaceAndPath(
                                     MOD_ID,
-                                    attribute.getRegisteredName().replaceFirst("(minecraft:)|(rings_and_things:)|(kielsonsapi:)", "") + "_ring"
+                                    attribute.getRegisteredName().replaceFirst("(minecraft:)|(powerful_artifacts_and_trinkets:)|(kielsonsapi:)", "") + "_ring"
                             ),
                             value,
                             operation

@@ -1,0 +1,99 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_empty"
+        },
+        "when": {
+          "gem": "none"
+        }
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_ruby"
+        },
+        "when": {
+          "gem": "ruby"
+        }
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_peridot"
+        },
+        "when": {
+          "gem": "peridot"
+        }
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_tanzanite"
+        },
+        "when": {
+          "gem": "tanzanite"
+        }
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_sunstone"
+        },
+        "when": {
+          "gem": "sunstone"
+        }
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_aquamarine"
+        },
+        "when": {
+          "gem": "aquamarine"
+        }
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_malachite"
+        },
+        "when": {
+          "gem": "malachite"
+        }
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_sapphire"
+        },
+        "when": {
+          "gem": "sapphire"
+        }
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_topaz"
+        },
+        "when": {
+          "gem": "topaz"
+        }
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "powerful_artifacts_and_trinkets:item/iron_necklace_opal"
+        },
+        "when": {
+          "gem": "opal"
+        }
+      }
+    ],
+    "component": "powerful_artifacts_and_trinkets:jewelry",
+    "property": "minecraft:component"
+  }
+}

@@ -1,6 +1,6 @@
 package com.kielson.mixin.jewelry_slots;
 
-import com.kielson.RingsAndThingsTags;
+import com.kielson.PowArtAndTrinTags;
 import com.kielson.jewelry_slots.JewelrySlot;
 import com.kielson.jewelry_slots.PlayerJewelrySlots;
 import net.minecraft.world.SimpleContainer;
@@ -22,9 +22,9 @@ public abstract class InventoryMenuMixin {
         SimpleContainer customContainer = ((PlayerJewelrySlots) owner).getJewelrySlotsContainer();
         AbstractContainerMenu containerMenu = (AbstractContainerMenu)(Object)this;
 
-        containerMenu.addSlot(new JewelrySlot(customContainer, PlayerJewelrySlots.RING_SLOT, 77, 44, "container/slot/ring", RingsAndThingsTags.RINGS));
-        containerMenu.addSlot(new JewelrySlot(customContainer, PlayerJewelrySlots.BRACELET_SLOT, 77, 26, "container/slot/bracelet", RingsAndThingsTags.BRACELETS));
-        containerMenu.addSlot(new JewelrySlot(customContainer, PlayerJewelrySlots.NECKLACE_SLOT, 77, 8, "container/slot/necklace", RingsAndThingsTags.NECKLACES));
+        containerMenu.addSlot(new JewelrySlot(customContainer, PlayerJewelrySlots.RING_SLOT, 77, 44, "container/slot/ring", PowArtAndTrinTags.RINGS));
+        containerMenu.addSlot(new JewelrySlot(customContainer, PlayerJewelrySlots.BRACELET_SLOT, 77, 26, "container/slot/bracelet", PowArtAndTrinTags.BRACELETS));
+        containerMenu.addSlot(new JewelrySlot(customContainer, PlayerJewelrySlots.NECKLACE_SLOT, 77, 8, "container/slot/necklace", PowArtAndTrinTags.NECKLACES));
     }
 
     @Inject(method = "quickMoveStack", at = @At("HEAD"), cancellable = true)

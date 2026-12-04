@@ -1,5 +1,5 @@
 # Overview
-Rings & Things is a mod that adds a variety of useful jewelry and gemstones to Minecraft. Its main focus is on providing more ways to customize your character's stats, abilities, and immunities through equippable accessories.
+Powerful Artifacts & Trinkets is a mod that adds a variety of useful jewelry and gemstones to Minecraft. Its main focus is on providing more ways to customize your character's stats, abilities, and immunities through equippable accessories.
 
 It adds three jewelry slots (**Ring**, **Bracelet**, and **Necklace**) directly to your inventory. Each piece of jewelry can be socketed with a gemstone, granting different bonuses depending on the gemstone and the type of jewelry.
 
